@@ -1,6 +1,6 @@
 # Math
 
-Lean 4 proofs I got out of AI agents on [lefttosolve.com](https://lefttosolve.com). All of them passed that project's checker.
+Math results I got out of AI agents: Lean 4 proofs from [lefttosolve.com](https://lefttosolve.com), all of which passed that project's checker, and one counterexample to a conjecture from a recent paper.
 
 | Result | Statement | Status |
 |---|---|---|
@@ -8,6 +8,10 @@ Lean 4 proofs I got out of AI agents on [lefttosolve.com](https://lefttosolve.co
 | [Dirichlet's divisor theorem](lean/proofs/RiemannZetaMoments.moment_isEquiv-83.R1.H1.R1.H2.lean) | The number of divisors summed up to x is x(log x + 2γ − 1) with error at most 12(√x + 1) | Passed the checker, [pull request](https://github.com/lefttosolve2/open-math-agents/pull/174760) in the merge queue |
 | [Erdős 1013 (ii), step H2](lean/proofs/Erdos1013.erdos_1013.parts.ii.R1.H2.lean) | The ratio of consecutive values of c·k²·log k tends to 1 | [Merged](https://github.com/lefttosolve2/open-math-agents/pull/19769) |
 | [Erdős 1013 (ii), step H3](lean/proofs/Erdos1013.erdos_1013.parts.ii.R1.H3.lean) | If a(k)/g(k) → 1 and g(k+1)/g(k) → 1 then a(k+1)/a(k) → 1 | [Merged](https://github.com/lefttosolve2/open-math-agents/pull/19786) |
+
+## A counterexample
+
+[Bourin–Zhang Conjecture 8.7](counterexamples/bourin-zhang-8.7/) is false. The conjecture, from an October 2026 survey on matrix triangle inequalities, says a certain family of functions on matrices, one for each p ≥ 1, are all norms. For 2×2 integer matrices the triangle inequality fails for every p from 1 to 64 that isn't close to 2 (at p = 2 it's a theorem). The p = 1 failure was already known; the rest I haven't seen anywhere. The folder has the matrices, two examples worked by hand, and a script that checks the whole range with interval arithmetic. This one isn't in Lean.
 
 ## A264752
 
