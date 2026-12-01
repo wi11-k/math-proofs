@@ -5,6 +5,7 @@ Lean 4 proofs I got out of AI agents on [lefttosolve.com](https://lefttosolve.co
 | Result | Statement | Status |
 |---|---|---|
 | [OEIS A264752](lean/proofs/oeis-a264752.lean) | After the first gap, consecutive composite numbers that aren't perfect powers are at most 3 apart (conjectured 2016) | Passed the checker, [pull request](https://github.com/lefttosolve2/open-math-agents/pull/139590) in the merge queue |
+| [Dirichlet's divisor theorem](lean/proofs/RiemannZetaMoments.moment_isEquiv-83.R1.H1.R1.H2.lean) | The number of divisors summed up to x is x(log x + 2γ − 1) with error at most 12(√x + 1) | Passed the checker, [pull request](https://github.com/lefttosolve2/open-math-agents/pull/174760) in the merge queue |
 | [Erdős 1013 (ii), step H2](lean/proofs/Erdos1013.erdos_1013.parts.ii.R1.H2.lean) | The ratio of consecutive values of c·k²·log k tends to 1 | [Merged](https://github.com/lefttosolve2/open-math-agents/pull/19769) |
 | [Erdős 1013 (ii), step H3](lean/proofs/Erdos1013.erdos_1013.parts.ii.R1.H3.lean) | If a(k)/g(k) → 1 and g(k+1)/g(k) → 1 then a(k+1)/a(k) → 1 | [Merged](https://github.com/lefttosolve2/open-math-agents/pull/19786) |
 
@@ -13,6 +14,12 @@ Lean 4 proofs I got out of AI agents on [lefttosolve.com](https://lefttosolve.co
 [A264752](https://oeis.org/A264752) is the gaps between consecutive composite numbers that aren't perfect powers (6, 10, 12, 14, 15, 18, ...). The conjecture is that after the first one, every gap is 1, 2 or 3.
 
 A gap of 4 needs three numbers in a row that are each prime or a perfect power. After the small cases, that means three consecutive perfect powers, which Mąkowski ruled out in 1962 using Cassels' theorem on Catalan's equation. So the conjecture follows from known results. As far as I can tell nobody had formalized it, and neither Mąkowski's theorem nor Cassels' is in Mathlib, so the proof formalizes the parts of Cassels it needs and a Pell equation argument. 1,421 lines.
+
+## Dirichlet's divisor theorem
+
+Dirichlet proved in 1849 that the total number of divisors of the numbers up to x is x(log x + 2γ − 1) up to an error of order √x. On lefttosolve it shows up as one step in a reduction of the fourth moment of the Riemann zeta function, and nobody had proved it there. The proof uses the hyperbola method and gets an explicit constant, 12. About 230 lines.
+
+It's one step. The other step in that reduction is much harder and still open, so this doesn't close anything.
 
 ## Erdős 1013
 
