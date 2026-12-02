@@ -1,6 +1,6 @@
 # Math
 
-Math results I got out of AI agents: Lean 4 proofs from [lefttosolve.com](https://lefttosolve.com), all of which passed that project's checker, and one counterexample to a conjecture from a recent paper.
+Math results I got out of AI agents: Lean 4 proofs from [lefttosolve.com](https://lefttosolve.com), all of which passed that project's checker, and 2×2 counterexamples to a conjecture from a recent paper (which someone else had already disproved in larger sizes).
 
 | Result | Statement | Status |
 |---|---|---|
@@ -11,7 +11,7 @@ Math results I got out of AI agents: Lean 4 proofs from [lefttosolve.com](https:
 
 ## A counterexample
 
-[Bourin–Zhang Conjecture 8.7](counterexamples/bourin-zhang-8.7/) is false. The conjecture, from an October 2026 survey on matrix triangle inequalities, says a certain family of functions on matrices, one for each p ≥ 1, are all norms. For 2×2 integer matrices the triangle inequality fails for every p from 1 to 64 that isn't close to 2 (at p = 2 it's a theorem). The p = 1 failure was already known; the rest I haven't seen anywhere. The folder has the matrices, two examples worked by hand, and a script that checks the whole range with interval arithmetic. This one isn't in Lean.
+[Bourin–Zhang Conjecture 8.7](counterexamples/bourin-zhang-8.7/) fails already for 2×2 matrices. The conjecture, from an October 2026 survey on matrix triangle inequalities, says a certain family of functions on matrices, one for each p ≥ 1, are all norms. It had [already been disproved](https://github.com/mxym/math/tree/main/research/power-symmetric-modulus-norm) on 19 Nov 2026 using 4×4 matrices; this was found independently on 1 Dec and adds 2×2 integer examples for every p from 1 to 64 that isn't close to 2 (at p = 2 it's a theorem). The folder has the matrices, two examples worked by hand, and a script that checks the whole range with interval arithmetic. This one isn't in Lean.
 
 ## A264752
 

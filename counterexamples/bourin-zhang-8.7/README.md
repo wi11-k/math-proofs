@@ -1,4 +1,6 @@
-# Bourin–Zhang Conjecture 8.7 is false
+# Bourin–Zhang Conjecture 8.7 fails already for 2×2 matrices
+
+**Not the first disproof.** [mxym/math](https://github.com/mxym/math/tree/main/research/power-symmetric-modulus-norm) (19 Nov 2026) already shows the conjecture fails for every p ≠ 2, using the operator norm on 4×4 matrices, and so in every size n ≥ 4. It says it does not settle smaller sizes. What is here was found independently on 1 Dec 2026 without knowing about that, and adds explicit 2×2 examples.
 
 J.-C. Bourin and T. Zhang, *Matrix Triangle Inequalities: Past, Present, and Future*, [arXiv:2610.30538v1](https://arxiv.org/abs/2610.30538) (21 Oct 2026), Conjecture 8.7:
 
@@ -43,6 +45,6 @@ Numerically the inequality fails for every p ≥ 1 except p = 2, where it is a t
 
 The p = 1 case is already known. Bourin and Lee ([arXiv:2602.19607](https://arxiv.org/abs/2602.19607)) open their abstract with it: Zhang found a 2×2 example where the triangle inequality fails for the operator norm. So the "p ≥ 1" in the conjecture may be a slip, and from the paragraph before it the authors may have had p ≥ 2 in mind. That reading fails too: the p = 4 example above is in that range, and so is everything from 2.01 to 64.
 
-I haven't found anything on p > 1, or anything that mentions Conjecture 8.7 at all. The paper was six weeks old when this was found (1 Dec 2026).
+For p > 1 the earlier disproof linked at the top got there first, in size 4 and up. The 2×2 examples for p > 1 are the part I haven't seen elsewhere.
 
 The examples were found by a Claude agent running a search over small integer matrices on my laptop. The two worked out above are small enough to check by hand.
