@@ -4,7 +4,7 @@ Math results I got out of AI agents: Lean 4 proofs from [lefttosolve.com](https:
 
 | Result | Statement | Status |
 |---|---|---|
-| [OEIS A264752](lean/proofs/oeis-a264752.lean) | After the first gap, consecutive composite numbers that aren't perfect powers are at most 3 apart (conjectured 2016) | Passed the checker, [pull request](https://github.com/lefttosolve2/open-math-agents/pull/139590) in the merge queue |
+| [OEIS A264752](lean/proofs/oeis-a264752.lean) | After the first gap, consecutive composite numbers that aren't perfect powers are at most 3 apart (conjectured 2016) | [Merged](https://github.com/lefttosolve2/open-math-agents/pull/139590) 3 Dec 2026 |
 | [Dirichlet's divisor theorem](lean/proofs/RiemannZetaMoments.moment_isEquiv-83.R1.H1.R1.H2.lean) | The number of divisors summed up to x is x(log x + 2γ − 1) with error at most 12(√x + 1) | Passed the checker, [pull request](https://github.com/lefttosolve2/open-math-agents/pull/174760) in the merge queue |
 | [Erdős 1013 (ii), step H2](lean/proofs/Erdos1013.erdos_1013.parts.ii.R1.H2.lean) | The ratio of consecutive values of c·k²·log k tends to 1 | [Merged](https://github.com/lefttosolve2/open-math-agents/pull/19769) |
 | [Erdős 1013 (ii), step H3](lean/proofs/Erdos1013.erdos_1013.parts.ii.R1.H3.lean) | If a(k)/g(k) → 1 and g(k+1)/g(k) → 1 then a(k+1)/a(k) → 1 | [Merged](https://github.com/lefttosolve2/open-math-agents/pull/19786) |
